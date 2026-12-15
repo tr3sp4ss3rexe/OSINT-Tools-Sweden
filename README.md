@@ -2,9 +2,11 @@
 <img src="Flag_of_Swedenpng.png" alt="COUNTRY-NAME_FLAG"/>
 A list of OSINT resources and tools that may be useful to you when conducting investigations related to Sweden. 
 
-Arranged for [OSINT For Countries V2.0](https://github.com/paulpogoda/OSINT-for-countries-V2.0)
+Arranged for [OSINT-for-countries](https://github.com/wddadk/OSINT-for-countries) project by @wddadk & [OSINT For Countries V2.0](https://github.com/paulpogoda/OSINT-for-countries-V2.0).
 
-**Last Updated:** 12th Jan 2026
+
+By: @tr3sp4ss3rexe
+**Last Updated:** 15th Dec 2026
 
 ## Table of contents:
  - [Open Data portals](#open-data-portals)
